@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hany Hisham portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Hany Hisham, a quality control specialist and team trainer working on high-definition map labeling for autonomous vehicles. Sections for experience, AutoCAD drawings, about, skills and contact. Clean editorial look with a marker-yellow highlight, light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: left-aligned editorial column, big type, ruled sections, one marker-yellow highlight. */
+:root{
+  --bg:#0E161D; --surface:#1E2C3A; --ink:#E9EEF2; --muted:#A3B2BF; --line:#36495B;
+  --accent:#4FD1C5; --mark:#FFD84A; --on-accent:#0E161D;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.05}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.logo{font-family:var(--display);font-weight:800;font-size:20px;text-decoration:none}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+main,footer{position:relative;z-index:1}
+.hright{display:flex;align-items:center;gap:20px}
+@media (max-width:640px){.top .wrap{height:auto;min-height:60px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}.hright{gap:12px}nav{gap:12px}nav a{font-size:14px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Hany Hisham</a>
+    <div class="hright">
+    <nav aria-label="Main">
+      <a href="#work">Experience</a><a href="#drawings">Drawings</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{padding:72px 0 56px}
+.role{font-weight:600;color:var(--mark);margin:0 0 16px;text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.hero h1{font-weight:800;font-size:clamp(40px,8vw,84px);letter-spacing:-.02em;max-width:15ch}
+.hero h1 mark{background:linear-gradient(transparent 58%,var(--mark) 58% 92%,transparent 92%);color:inherit;padding:0 .08em}
+.hero p.lead{max-width:58ch;font-size:20px;color:var(--muted);margin:24px 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+.stats b{display:block;font-family:var(--display);font-size:38px;font-weight:800;font-variant-numeric:tabular-nums}
+.stats span{color:var(--muted);font-size:15px}
+</style>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <p class="role">Quality control and team trainer</p>
+    <h1>I keep map data <mark>accurate</mark> and teams sharp.</h1>
+    <p class="lead">I work on labeling high-definition maps for autonomous vehicles. I check the quality of every batch and train the people who produce it.</p>
+    <div class="btns">
+      <a class="btn primary" href="#work">See my experience</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <div class="stats">
+      <div><b>8+</b><span>years of work experience</span></div>
+      <div><b>6</b><span>companies</span></div>
+      <div><b>1</b><span>city I call home, Cairo</span></div>
+      <div><b>B2</b><span>English level</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+section.block{padding:64px 0;border-top:1px solid var(--line)}
+.head{display:flex;align-items:baseline;gap:16px;margin-bottom:32px;flex-wrap:wrap}
+.head h2{font-size:clamp(30px,5vw,46px);font-weight:800;letter-spacing:-.01em}
+.head small{color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card .tag{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.card h3{font-size:24px;font-weight:700;line-height:1.15}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.card .result{margin-top:auto;padding-top:14px;border-top:1px dashed var(--line);font-weight:600;font-size:15px}
+.card.now{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.badge{display:inline-block;background:var(--mark);color:#101C26;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-left:8px;letter-spacing:0;text-transform:none}
+</style>
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="head"><h2>Experience</h2><small>Most recent first</small></div>
+    <div class="grid">
+      <article class="card now"><span class="tag">11/2025 to now<span class="badge">Current</span></span><h3>Quality Control and Team Trainer</h3><p>Reviewing the quality of high-definition map labeling and training the labeling team to meet the standard.</p><div class="result">Micro Engineering Co., Heliopolis</div></article>
+      <article class="card"><span class="tag">08/2024 to 11/2025</span><h3>Data Labeler</h3><p>Labeled high-definition maps for autonomous vehicles, where small errors matter.</p><div class="result">Micro Engineering Co., Heliopolis</div></article>
+      <article class="card"><span class="tag">11/2023 to 05/2024</span><h3>Operation Manager</h3><p>Ran daily operations for a mobility company, coordinating teams across two Cairo-area locations.</p><div class="result">Scooby Mobility Co., Madinty and Sheikh Zayed</div></article>
+      <article class="card"><span class="tag">12/2021 to 10/2023</span><h3>Road Surveyor</h3><p>Surveyed major road projects, including El-Saaqa Street, Rod El Farag Axis, 6th of October Axis, Cablat Road in Giza and Dabaa Axis.</p><div class="result">Oyoun Misr for Contracting Co.</div></article>
+      <article class="card"><span class="tag">02/2020 to 12/2021</span><h3>Call Center Agent and Technical Support</h3><p>Handled customer calls and fixed technical problems for Vodafone customers.</p><div class="result">BDO-Esnad, Heliopolis</div></article>
+      <article class="card"><span class="tag">2017 to 2020</span><h3>Customer-facing roles</h3><p>Vodafone call center agent at Wasla, then order taker and cashier at Asian Corner restaurant in Sun City and City Center Almaza.</p><div class="result">Where I learned to serve customers well</div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:1fr;gap:32px}
+@media (min-width:800px){.about{grid-template-columns:1.4fr 1fr;gap:56px}}
+.about p{margin:0 0 16px;max-width:62ch}
+.facts{list-style:none;margin:0;padding:0;display:grid;align-self:start;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.facts li:last-child{border-bottom:0}
+.facts span{color:var(--muted)}
+.facts b{font-weight:600;text-align:right}
+</style>
+<style>
+.proj{margin-bottom:48px}
+.proj:last-child{margin-bottom:0}
+.proj h3{font-size:26px;font-weight:700;margin-bottom:6px}
+.proj>p{margin:0 0 20px;color:var(--muted);max-width:62ch}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.shot{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;font:inherit;color:inherit;text-align:left;cursor:zoom-in;min-width:0}
+.shot:hover{border-color:var(--accent)}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:8px;display:block}
+.shot span{font-weight:600;font-size:15px;padding:0 4px 4px}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(8,14,20,.92);display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px}
+.lb[hidden]{display:none}
+.lb .bar{width:100%;max-width:1200px;display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;font-weight:600}
+.lb button{font:600 15px var(--body);cursor:pointer;background:#fff;color:#101C26;border:0;border-radius:999px;padding:8px 18px}
+.lb .view{flex:1;min-height:0;width:100%;max-width:1200px;overflow:auto;background:#fff;border-radius:10px}
+.lb .view img{display:block;width:100%;height:auto}
+</style>
+<section class="block" id="drawings">
+  <div class="wrap">
+    <div class="head"><h2>AutoCAD drawings</h2><small>Select a drawing to open it larger</small></div>
+    <div class="proj">
+      <h3>Residential tower</h3>
+      <p>A full set of sheets for a residential building with shops on the ground floor: foundations, columns, floor plans and the front elevation.</p>
+      <div class="gal">
+        <button type="button" class="shot" data-src="img/foundations.jpg" data-cap="Residential tower: foundations plan"><img src="img/foundations.jpg" alt="Foundations plan with footing types and a reinforcement table" loading="lazy"><span>Foundations plan</span></button>
+        <button type="button" class="shot" data-src="img/axes-columns.jpg" data-cap="Residential tower: axes and columns"><img src="img/axes-columns.jpg" alt="Column layout on the structural grid with a reinforcement table" loading="lazy"><span>Axes and columns</span></button>
+        <button type="button" class="shot" data-src="img/ground-floor.jpg" data-cap="Residential tower: ground floor plan"><img src="img/ground-floor.jpg" alt="Ground floor plan with an entrance, three shops and a staircase" loading="lazy"><span>Ground floor plan</span></button>
+        <button type="button" class="shot" data-src="img/typical-floor.jpg" data-cap="Residential tower: typical floor plan"><img src="img/typical-floor.jpg" alt="Typical floor plan of an apartment with furniture and dimensions" loading="lazy"><span>Typical floor plan</span></button>
+        <button type="button" class="shot" data-src="img/roof-reinforcement.jpg" data-cap="Residential tower: typical roof reinforcement"><img src="img/roof-reinforcement.jpg" alt="Reinforcement plan of the typical roof slab" loading="lazy"><span>Typical roof reinforcement</span></button>
+        <button type="button" class="shot" data-src="img/facade.jpg" data-cap="Residential tower: front elevation"><img src="img/facade.jpg" alt="Front elevation of a six-floor building with balconies and an ornate entrance gate" loading="lazy"><span>Front elevation</span></button>
+      </div>
+    </div>
+    <div class="proj">
+      <h3>Residential villa</h3>
+      <p>Column layout and reinforcement schedule for a villa, with seven column types by floor level.</p>
+      <div class="gal">
+        <button type="button" class="shot" data-src="img/villa-columns.jpg" data-cap="Residential villa: columns"><img src="img/villa-columns.jpg" alt="Villa column plan with general notes and a column reinforcement table" loading="lazy"><span>Columns plan and schedule</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Drawing viewer">
+  <div class="bar"><span id="lbcap"></span><button type="button" id="lbclose">Close</button></div>
+  <div class="view"><img id="lbimg" alt=""></div>
+</div>
+<section class="block" id="about">
+  <div class="wrap">
+    <div class="head"><h2>About</h2></div>
+    <div class="about">
+      <div>
+        <p>I'm a quality control specialist with a record of delivering accurate work at Micro Engineering Egypt, first as a data labeler for autonomous vehicle maps and now as the person who checks the work and trains the team.</p>
+        <p>I pay attention to detail, solve problems calmly and coordinate people well. My earlier years in technical support taught me to care about the experience of the person on the other end.</p>
+        <p>I enjoy learning new tools and processes quickly, and I like explaining them to others.</p>
+      </div>
+      <ul class="facts">
+        <li><span>Based in</span><b>Cairo, Egypt</b></li>
+        <li><span>Education</span><b>BA of Arts, Geography<br>Ain Shams, 2017 to 2021</b></li>
+        <li><span>Language</span><b>English B2</b></li>
+        <li><span>Currently</span><b>Micro Engineering Co.</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="activities">
+  <div class="wrap">
+    <div class="head"><h2>Leadership and activities</h2><small>During university, 2017 to 2021</small></div>
+    <div class="grid">
+      <article class="card"><span class="tag">2017 to 2021</span><h3>A Plus Team</h3><p>Member from 2017 to 2019, then Head and President from 2019 to 2021.</p><div class="result">Faculty of Arts, Ain Shams University</div></article>
+      <article class="card"><span class="tag">2019 to 2021</span><h3>Society of Petroleum Engineers team</h3><p>Head of the Organization Committee from 2019 to 2021, and Secretary from 2020 to 2021.</p><div class="result">Faculty of Petroleum Engineering, Al-Azhar University</div></article>
+      <article class="card"><span class="tag">2017 to 2021</span><h3>Student union</h3><p>Member from 2017 to 2018, then Assistant Secretary of the Families Committee from 2020 to 2021.</p><div class="result">Faculty of Arts, Ain Shams University</div></article>
+      <article class="card"><span class="tag">2017 to 2018</span><h3>Bina Initiative</h3><p>Member of the initiative, part of the Nabta Program.</p><div class="result">Ministry of Solidarity</div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.skills section{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.skills h3{font-size:20px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:15px}
+</style>
+<section class="block" id="skills">
+  <div class="wrap">
+    <div class="head"><h2>Skills</h2></div>
+    <div class="skills">
+      <section><h3>Quality and data</h3><ul class="chips"><li>Quality control</li><li>Attention to detail</li><li>Data labeling</li><li>HD map labeling</li></ul></section>
+      <section><h3>People</h3><ul class="chips"><li>Team coordination</li><li>Training</li><li>Public speaking</li><li>Customer support</li></ul></section>
+      <section><h3>Tools and ways of working</h3><ul class="chips"><li>Problem solving</li><li>Planning</li><li>Learning agility</li><li>Microsoft Office</li><li>AutoCAD</li><li>Google Sheets</li><li>Slack</li></ul></section>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;gap:24px;max-width:640px}
+.contact p{margin:0;font-size:20px;color:var(--muted)}
+.mail{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.mail code{font:600 20px var(--body);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 18px;overflow-wrap:anywhere}
+.mail button{font:600 16px var(--body);cursor:pointer;background:var(--accent);color:var(--on-accent);border:0;border-radius:999px;padding:13px 22px}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-weight:600}
+.links a{color:var(--accent)}
+.status{min-height:1.4em;font-size:15px;color:var(--muted)}
+.phones{display:flex;gap:12px;flex-wrap:wrap}
+.num{position:relative}
+.numbtn{font:600 20px var(--body);color:var(--ink);cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 18px;font-variant-numeric:tabular-nums;transition:border-color .15s}
+.numbtn:hover,.numbtn[aria-expanded="true"]{border-color:var(--accent)}
+.menu{position:absolute;left:0;top:calc(100% + 8px);z-index:4;min-width:200px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.menu[hidden]{display:none}
+.menu a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;text-decoration:none;font:600 16px var(--body)}
+.menu a:hover{background:var(--bg)}
+.menu .ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.menu .ic svg{width:19px;height:19px;fill:currentColor}
+.menu .wa .ic{background:#1FA855;color:#fff}
+.menu .call .ic{background:var(--accent);color:var(--on-accent)}
+</style>
+<section class="block" id="contact">
+  <div class="wrap">
+    <div class="head"><h2>Let's talk</h2></div>
+    <div class="contact">
+      <p>Looking for someone to check quality, train a team or run operations? Send me an email.</p>
+      <div class="mail">
+        <code id="email">hanyatala58@gmail.com</code>
+        <button type="button" id="copy">Copy email</button>
+      </div>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.1L2 22l5-1.6A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 15l-.3-.2-3 .9.9-2.9-.2-.3A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.4c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.300 2.4.9 2.9.8 3.400.7.5-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400l-.5-.3-1.800-.9c-.3-.1-.5-.1-.6.100l-.8 1c-.2.2-.3.2-.6.1-.3-.2-1.100-.4-2.100-1.300-.8-.7-1.300-1.500-1.400-1.800-.2-.3 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.900c-.2-.5-.4-.4-.6-.4z"/></symbol>
+        <symbol id="i-call" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.200-2.200a1 1 0 0 1 1-.25c1.100.37 2.300.57 3.600.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.57 3.600a1 1 0 0 1-.25 1z"/></symbol>
+      </svg>
+      <div class="phones">
+        <div class="num">
+          <button type="button" class="numbtn" aria-haspopup="true" aria-expanded="false">+20 102 894 1021</button>
+          <div class="menu" hidden>
+            <a class="call" href="tel:+201028941021"><span class="ic"><svg aria-hidden="true"><use href="#i-call"/></svg></span>Call</a>
+            <a class="wa" href="https://wa.me/201028941021" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>WhatsApp</a>
+          </div>
+        </div>
+        <div class="num">
+          <button type="button" class="numbtn" aria-haspopup="true" aria-expanded="false">+20 102 990 3972</button>
+          <div class="menu" hidden>
+            <a class="call" href="tel:+201029903972"><span class="ic"><svg aria-hidden="true"><use href="#i-call"/></svg></span>Call</a>
+            <a class="wa" href="https://wa.me/201029903972" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="status" id="status" role="status"></div>
+      <div class="links"><a href="https://www.linkedin.com/in/hany-hisham-b3921alaa/" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer><div class="wrap"><span>© 2026 Hany Hisham</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+document.getElementById('copy').addEventListener('click',async()=>{
+  const s=document.getElementById('status'),t=document.getElementById('email').textContent;
+  try{await navigator.clipboard.writeText(t);s.textContent='Email copied.'}
+  catch(e){s.textContent='Select the address above and copy it.'}
+});
+const closeMenus=()=>document.querySelectorAll('.num').forEach(n=>{n.querySelector('.menu').hidden=true;n.querySelector('.numbtn').setAttribute('aria-expanded','false')});
+document.querySelectorAll('.numbtn').forEach(b=>b.addEventListener('click',e=>{
+  e.stopPropagation();
+  const m=b.nextElementSibling,open=m.hidden;
+  closeMenus();
+  if(open){m.hidden=false;b.setAttribute('aria-expanded','true')}
+}));
+document.addEventListener('click',closeMenus);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenus()});
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap');
+const closeLb=()=>{lb.hidden=true;lbimg.removeAttribute('src');document.body.style.overflow=''};
+document.querySelectorAll('.shot').forEach(b=>b.addEventListener('click',()=>{
+  lbimg.src=b.dataset.src;lbimg.alt=b.dataset.cap;lbcap.textContent=b.dataset.cap;
+  lb.hidden=false;document.body.style.overflow='hidden';document.getElementById('lbclose').focus();
+}));
+document.getElementById('lbclose').addEventListener('click',closeLb);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)closeLb()});
+</script>
+</body>
+</html>
